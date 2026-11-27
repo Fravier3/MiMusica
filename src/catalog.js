@@ -5,15 +5,15 @@ export const categories = [
     "entries": [
       {
         "name": "Salsa romántica",
-        "url": "https://music.youtube.com/playlist?list=RDCLAK5uy_lRQbFal-JOe45Qa-ERq9tTVUIv6WZFW_WA"
+        "url": "https://music.youtube.com/playlist?list=RDCLAK5uy_lRQbFalJOe45Qa-ERq9tTVUIv6WZFW_WA"
       },
       {
         "name": "Eddie Santiago",
-        "url": "https://music.youtube.com/playlist?list=PL4iSbgi3WlCqGbZMju-Yp6R8qJFEGLILx2"
+        "url": "https://music.youtube.com/playlist?list=PL4iSbgi3WlCqGbZMjuYp6R8qJFEGLILx2"
       },
       {
         "name": "Salsa variada",
-        "url": "https://music.youtube.com/playlist?list=PLvOaB165tGDQEthhvu7xtRi-jAiKYmxlEc"
+        "url": "https://music.youtube.com/playlist?list=PLvOaB165tGDQEthhvu7xtRijAiKYmxIEc"
       },
       {
         "name": "El Gran Combo",
@@ -27,11 +27,11 @@ export const categories = [
     "entries": [
       {
         "name": "Merengue de los 90",
-        "url": "https://music.youtube.com/playlist?list=PLR-zZSw7gP1ATdeeTFpiZ7AYcp-VY7Zr2q"
+        "url": "https://music.youtube.com/playlist?list=PLR-zZSw7gP1ATdeeTFpiZ7AYcpVY7Zr2q"
       },
       {
         "name": "Merengue clásico de los 90 y 2000",
-        "url": "https://music.youtube.com/playlist?list=PLmpi3cdBEtOER8Njr8eCAXRy-UZuEKyzTs"
+        "url": "https://music.youtube.com/playlist?list=PLmpi3cdBEtOER8Njr8eCAXRyUZuEKyzTs"
       }
     ]
   },
@@ -41,7 +41,7 @@ export const categories = [
     "entries": [
       {
         "name": "Pop latino de los 2000",
-        "url": "https://music.youtube.com/playlist?list=RDCLAK5uy_kb9VsP3UHT-ddsaLV_LvfUnZW7i01Il_5c"
+        "url": "https://music.youtube.com/playlist?list=RDCLAK5uy_kb9VsP3UHTddsaLV_LvfUnZW7i01Il_5c"
       }
     ]
   },
@@ -61,7 +61,7 @@ export const categories = [
     "entries": [
       {
         "name": "Bombazo navideño vol. 1, 2 y 3",
-        "url": "https://music.youtube.com/playlist?list=PLKY07mwz1uoMe8eXy2wD-MvwFTLGGd6wH_"
+        "url": "https://music.youtube.com/playlist?list=PLKY07mwz1uoMe8eXy2wDMvwFTLGGd6wH_"
       }
     ]
   }
