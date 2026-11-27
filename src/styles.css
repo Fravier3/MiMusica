@@ -111,3 +111,5 @@ a:focus-visible { outline: 3px solid #245b46; outline-offset: 2px; }
 a:active { filter: brightness(.92); }
 .empty { border: 1px solid #d8d2c8; border-radius: 20px; padding: 18px; }
 svg { display: block; width: 100%; }
+
+.brand-logo { width: 52px; height: 52px; flex: 0 0 52px; border-radius: 14px; object-fit: cover; }

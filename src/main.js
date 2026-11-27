@@ -54,7 +54,12 @@ function render(focus = false) {
     header.append(back);
   }
   const title = element('div', 'title');
-  title.append(heading, glyph(category?.id ?? 'note', 'brand'));
+  const logo = element('img', 'brand-logo');
+  logo.src = new URL('./icons/speaker-green-192.png', document.baseURI).href;
+  logo.alt = '';
+  logo.width = 52;
+  logo.height = 52;
+  title.append(heading, logo);
   header.append(title);
 
   const list = element('ul', 'cards');
