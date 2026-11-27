@@ -33,10 +33,7 @@ function musicHref(value) {
     const url = new URL(value);
     if (url.origin !== 'https://music.youtube.com') return null;
 
-    const fallback = encodeURIComponent(url.href);
-    return 'intent://' + url.host + url.pathname + url.search
-      + '#Intent;scheme=https;package=com.google.android.apps.youtube.music;S.browser_fallback_url='
-      + fallback + ';end';
+    return url.href;
   } catch {
     return null;
   }
@@ -65,8 +62,7 @@ function render(focus = false) {
     ? category.entries.flatMap(({ name, url }) => {
         const href = musicHref(url);
         if (!href) return [];
-        const android = /Android/i.test(navigator.userAgent);
-        return [card(name, 'note', 'play', android ? href : url)];
+        return [card(name, 'note', 'play', href)];
       })
     : categories.map(({ id, name }) => card(name, id, 'next', '#' + id));
 

@@ -17,14 +17,24 @@ const current = prefix + '${version}';
 const files = ${JSON.stringify(files)};
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(current).then(cache => cache.addAll(files)));
+  event.waitUntil(caches.open(current)
+    .then(cache => cache.addAll(files))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(
-    keys.filter(key => key.startsWith(prefix) && key !== current)
-      .map(key => caches.delete(key))
-  )));
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    const obsolete = keys.filter(key => key.startsWith(prefix) && key !== current);
+    await Promise.all(obsolete.map(key => caches.delete(key)));
+    await self.clients.claim();
+    if (obsolete.length) {
+      const windows = await self.clients.matchAll({ type: 'window' });
+      await Promise.all(windows
+        .filter(client => client.url.startsWith(self.registration.scope))
+        .map(client => client.navigate(client.url)));
+    }
+  })());
 });
 
 self.addEventListener('fetch', event => {
