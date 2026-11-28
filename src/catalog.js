@@ -42,6 +42,18 @@ export const categories = [
       {
         "name": "Pop latino de los 2000",
         "url": "https://music.youtube.com/watch?v=a-Bd5PjpeDc&list=RDCLAK5uy_kb9VsP3UHTddsaLV_LvfUnZW7i01Il_5c"
+      },
+      {
+        "name": "Charlie Zaa",
+        "url": "https://music.youtube.com/watch?v=cSl8EX0IOfE&list=OLAK5uy_mBV3EKZU_Kv3xfAna5ZxCrjnvDg3PYq1Q"
+      },
+      {
+        "name": "Rabito",
+        "url": "https://music.youtube.com/watch?v=dDEOZEqoaC4&list=OLAK5uy_nYmlIgJS_9ejBSzWRq_VU0jhyPgnJTPZk"
+      },
+      {
+        "name": "Franco de Vita",
+        "url": "https://music.youtube.com/watch?v=kN--yWPHxmo&list=OLAK5uy_kIzWLfxbaeV_9S-9quepbtRI843yy95VA"
       }
     ]
   },
@@ -62,6 +74,14 @@ export const categories = [
       {
         "name": "Bombazo navideño vol. 1, 2 y 3",
         "url": "https://music.youtube.com/watch?v=UvntW08b9c0&list=PLKY07mwz1uoMe8eXy2wDMvwFTLGGd6wH_"
+      },
+      {
+        "name": "Danny Rivera",
+        "url": "https://music.youtube.com/watch?v=3TgQN0xR6BI&list=PL7slfxvKuvzRCy4uacP7DWxaX__S7P8U3"
+      },
+      {
+        "name": "La Tuna de Cayey",
+        "url": "https://music.youtube.com/watch?v=ctyvi-6zrsg&list=OLAK5uy_nr2IKwNv6o-LUAKApETNz8pOJM8cDCtAM"
       }
     ]
   }
